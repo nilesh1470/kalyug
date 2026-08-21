@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kalyug Developers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Kalyug Developers</h1>
+<p>Professional Freelancing Development Services</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#order">Place Order</a>
+</nav>
+
+<section class="hero">
+<h2>Build Your Dream Website</h2>
+<p>Web Development | App Development | UI Design</p>
+<button onclick="scrollToOrder()">Place Order</button>
+</section>
+
+<section id="services" class="services">
+
+<div class="card">
+<h3>Website Development</h3>
+<p>Modern responsive websites</p>
+</div>
+
+<div class="card">
+<h3>App Development</h3>
+<p>Android and Web apps</p>
+</div>
+
+<div class="card">
+<h3>UI/UX Design</h3>
+<p>Professional user interface design</p>
+</div>
+
+</section>
+
+<section id="order" class="order">
+
+<h2>Place Your Order</h2>
+
+<form id="orderForm">
+
+<input type="text" placeholder="Your Name" id="name" required>
+<input type="email" placeholder="Email" id="email" required>
+
+<select id="service">
+<option>Website Development</option>
+<option>App Development</option>
+<option>UI Design</option>
+</select>
+
+<textarea placeholder="Project Description" id="description"></textarea>
+
+<button type="submit">Submit Order</button>
+
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 Kalyug Developers</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
